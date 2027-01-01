@@ -1,30 +1,54 @@
-![AI-Enabled Business Analyst · Product and process analysis · Requirements engineering · AI-assisted product delivery](assets/banners/profile.svg)
+![K. BHAVANI SANKAR · AI-Enabled Business Analyst · Product & Process Analysis | Requirements Engineering | AI-Assisted Product Delivery](assets/banners/profile.svg)
 
 ## About Me
 
-I’m an **AI-Enabled Business Analyst** with approximately three years of experience in business analysis and requirements engineering. I coordinate with stakeholders to understand how people use a product, map their workflows and translate business needs into requirements. I work with developers and testers to check those requirements through functional testing and user acceptance testing (UAT).
+I’m **K. Bhavani Sankar**, an **AI-Enabled Business Analyst** with approximately three years of experience. I work with business stakeholders, product teams, developers and testers to turn business needs into functionality that teams can build and verify.
+
+I gather and analyze requirements, map business processes and document workflows in BRDs, FRDs and user stories with acceptance criteria. I help prioritize features for the MVP and use AI-assisted UI/UX mockups to clarify how screens should work. In Agile teams using Scrum, I support sprint planning, track delivery with developers and QA, perform functional testing and support user acceptance testing (UAT).
 
 ## Professional Experience
 
 My work spans hospitality products, a government electricity board web application and US food delivery platforms. I’ve helped define minimum viable product (MVP) scope, reviewed user flows with delivery teams and supported testing from functional checks through UAT.
 
+### PRODUCT DELIVERY & AGILE COLLABORATION
+
+- **Sprint planning** — I help the team agree on scope and priorities, clarify tasks and answer requirements questions during estimation.
+- **Sprint delivery** — I walk developers through stories, business rules and acceptance criteria. With QA, I clarify workflows and expected results. I follow up on progress and flag missing requirements or implementation blockers that could affect the sprint goal.
+- **Functional review** — I compare implemented behavior with agreed requirements and coordinate follow-up with developers and testers to keep delivery aligned with sprint objectives.
+
 ## Core Business Analysis Competencies
 
-- **Requirements engineering** — Gather stakeholder needs, document business and functional requirements, and write user stories with acceptance criteria.
-- **Product and process analysis** — Map workflows, define MVP boundaries and review UI/UX decisions against business needs.
-- **Delivery and validation** — Coordinate with Agile and Scrum teams, check functional behavior and support UAT.
+- **Requirements Engineering** — Requirements gathering, BRDs and FRDs, user stories, acceptance criteria and business rules.
+- **Product & Process Analysis** — Business workflow analysis, MVP planning, feature prioritization, product requirements and UI/UX workflow reviews.
+- **AI-Assisted Product Design** — Mockup preparation, screen analysis, workflow visualization, AI-assisted documentation and requirements refinement.
+- **Agile & Sprint Collaboration** — Sprint planning, scope clarification, developer and QA coordination, progress tracking and sprint goal alignment.
+- **Quality & Validation** — Functional testing, test scenario preparation, UAT, requirements validation and defect clarification.
 
 ## Featured Projects
 
 ![01 · INNTRYX Ecosystem — connected hospitality product modules](assets/projects/inntryx.svg)
 
-### INNTRYX Ecosystem
+### INNTRYX HOSPITALITY MANAGEMENT ECOSYSTEM
 
-**Business context** — The hospitality ecosystem covers Vendor Management, Recipe Management, Kitchen Production, HRMS, Property Management System and Restaurant POS.
+*Hospitality Technology | Restaurant Operations | Product & Process Analysis*
 
-**My role** — I analyzed workflows, helped define requirements and MVP scope, and reviewed UI/UX flows with the delivery team.
+**Business context** — INNTRYX connects restaurant service and kitchen operations with inventory, suppliers, workforce management and business analysis.
 
-**Contributions** — I wrote user stories and acceptance criteria and coordinated functional validation with developers and testers.
+| Module | Application coverage or business function |
+| --- | --- |
+| Point of Sale (POS) | Web and mobile applications |
+| Kitchen Display System (KDS) | Web and mobile applications |
+| Inventory Management | Inventory operations and stock management |
+| Vendor Management | Vendor onboarding, verification and ongoing operations |
+| Recipe Management | Web and mobile applications |
+| HRMS | Web and mobile applications |
+| Payroll | Payroll management workflows |
+| Applicant Tracking System (ATS) | Web and mobile applications |
+| AI Insights | AI-assisted business insights and analysis of operations and business performance |
+
+**My role** — I gathered hospitality requirements, analyzed workflows across modules and helped define MVP scope and functional requirements. I wrote user stories and acceptance criteria, prepared AI-assisted UI/UX mockups and reviewed the fields and interactions on each screen.
+
+**Delivery collaboration** — I explained business flows to developers, who implemented the functionality, and clarified expected behavior with testers. I participated in sprint planning, tracked progress against sprint goals and coordinated functional validation. I reviewed implemented features against business expectations.
 
 [Explore a synthetic vendor management example →](case-studies/inntryx/README.md)
 
@@ -70,6 +94,10 @@ These **synthetic portfolio demonstrations** use fictional requirements and data
 
 ## AI-Assisted Business Analysis
 
+**Product design collaboration** — I use AI tools to analyze product requirements, visualize workflows and prepare product documentation. I translate requirements into screen concepts, UI/UX mockups and functional demonstrations. Reviewing layouts, forms, fields, navigation and user interactions helps me spot missing fields and gaps between steps.
+
+I refine mockups against business requirements, then walk developers through proposed screens and explain expected behavior and results to testers. These design reviews give both teams a shared reference for implementation and validation.
+
 **Synthetic portfolio demonstration** — This workflow uses a fictional menu import problem to illustrate how an analyst can review an AI-generated draft.
 
 ![Business problem → AI-assisted analysis → Analyst review → Requirements validation → User stories and acceptance criteria → Testing](assets/diagrams/ai-workflow.svg)
@@ -78,9 +106,9 @@ Should an invalid price block one menu item or the entire batch? The [synthetic 
 
 ## Tools and Technologies
 
-- **Business Analysis & Delivery** — Azure DevOps, process mapping, requirements documentation, Agile and Scrum
-- **Data & Technical Tools** — Excel, Power BI, Tableau, MySQL and Postman for API testing
-- **AI Tools** — ChatGPT, Gemini, Claude AI, GitHub Copilot and Google Antigravity
+- **Business Analysis & Delivery** — Azure DevOps, Microsoft Excel, Agile and Scrum, BRD / FRD, user stories and UAT
+- **Data & Technical** — Power BI, Tableau, MySQL and Postman
+- **AI-Assisted Tools** — Google Antigravity, Claude AI through Visual Studio Code, Gemini, OpenAI Codex, GitHub Copilot and ChatGPT
 
 ## Education
 
