@@ -4,11 +4,13 @@
 
 I’m **K. Bhavani Sankar**, an **AI-Enabled Business Analyst** with approximately three years of experience. I work with business stakeholders, product teams, developers and testers to turn business needs into functionality that teams can build and verify.
 
-I gather and analyze requirements, map business processes and document workflows in BRDs, FRDs and user stories with acceptance criteria. I help prioritize features for the MVP and use AI-assisted UI/UX mockups to clarify how screens should work. In Agile teams using Scrum, I support sprint planning, track delivery with developers and QA, perform functional testing and support user acceptance testing (UAT).
+I gather requirements, map business processes and use AI-assisted UI/UX mockups to clarify how screens should work. I support sprint planning, functional testing and user acceptance testing (UAT). I also write user manuals that guide people through everyday tasks in business applications.
 
 ## Professional Experience
 
 My work spans hospitality products, a government electricity board web application and US food delivery platforms. I’ve helped define minimum viable product (MVP) scope, reviewed user flows with delivery teams and supported testing from functional checks through UAT.
+
+**User manual preparation** — I write step-by-step instructions for different user roles, explaining how each screen supports a business process. I document module features, required inputs, validation rules and expected results. I check the instructions with developers and testers and update them when workflows change.
 
 ### PRODUCT DELIVERY & AGILE COLLABORATION
 
@@ -23,6 +25,7 @@ My work spans hospitality products, a government electricity board web applicati
 - **AI-Assisted Product Design** — Mockup preparation, screen analysis, workflow visualization, AI-assisted documentation and requirements refinement.
 - **Agile & Sprint Collaboration** — Sprint planning, scope clarification, developer and QA coordination, progress tracking and sprint goal alignment.
 - **Quality & Validation** — Functional testing, test scenario preparation, UAT, requirements validation and defect clarification.
+- **User Documentation & Knowledge Transfer** — User manuals, application workflow documentation, step-by-step instructions for features and modules, documentation validation and knowledge transfer support.
 
 ## Featured Projects
 
@@ -46,9 +49,11 @@ My work spans hospitality products, a government electricity board web applicati
 | Applicant Tracking System (ATS) | Web and mobile applications |
 | AI Insights | AI-assisted business insights and analysis of operations and business performance |
 
-**My role** — I gathered hospitality requirements, analyzed workflows across modules and helped define MVP scope and functional requirements. I wrote user stories and acceptance criteria, prepared AI-assisted UI/UX mockups and reviewed the fields and interactions on each screen.
+**Requirements and design** — I gathered and analyzed requirements across hospitality workflows and helped define MVP scope. I prepared business and functional requirements documents (BRDs and FRDs), user stories and acceptance criteria. I used AI-assisted UI/UX mockups to review screen layouts, fields and workflow steps.
 
-**Delivery collaboration** — I explained business flows to developers, who implemented the functionality, and clarified expected behavior with testers. I participated in sprint planning, tracked progress against sprint goals and coordinated functional validation. I reviewed implemented features against business expectations.
+**Delivery collaboration** — I clarified scope during sprint planning and followed up with developers and QA on progress toward sprint goals. I explained business flows to the developers responsible for implementation and walked testers through expected behavior.
+
+**Validation and user guidance** — I performed functional testing, coordinated UAT and reviewed implemented features against business requirements. I prepared user manuals and documented application workflows to explain how users complete tasks across screens.
 
 [Explore a synthetic vendor management example →](case-studies/inntryx/README.md)
 
@@ -60,7 +65,7 @@ My work spans hospitality products, a government electricity board web applicati
 
 **My role** — I analyzed business requirements and examined the application’s workflows.
 
-**Contributions** — I helped define functional requirements for how the application should behave within those workflows.
+**Contributions** — I helped define functional requirements and prepared user manuals with instructions for using the application.
 
 [Review a synthetic workflow specification →](case-studies/cgrf/README.md)
 
@@ -117,5 +122,5 @@ B.Tech in Mechanical Engineering · 2017
 ## Connect With Me
 
 - **GitHub** — [@Sankarkbs](https://github.com/Sankarkbs)
-- **LinkedIn** — [LinkedIn profile URL]
+- **LinkedIn** — [LinkedIn Profile](https://www.linkedin.com/in/bhavani-sankar-2975ba109/)
 - **Professional email** — [Professional email address]
