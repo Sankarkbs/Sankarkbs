@@ -123,4 +123,4 @@ B.Tech in Mechanical Engineering · 2017
 
 - **GitHub** — [@Sankarkbs](https://github.com/Sankarkbs)
 - **LinkedIn** — [LinkedIn Profile](https://www.linkedin.com/in/bhavani-sankar-2975ba109/)
-- **Professional email** — [Professional email address]
+- **Professional email** — [sankarrit1@gmail.com](mailto:sankarrit1@gmail.com)
