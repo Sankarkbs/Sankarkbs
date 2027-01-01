@@ -1,8 +1,16 @@
-![K. BHAVANI SANKAR · AI-Enabled Business Analyst · Product & Process Analysis | Requirements Engineering | AI-Assisted Product Delivery](assets/banners/profile.svg)
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/banners/profile-compact.svg">
+  <img src="assets/banners/profile.svg" width="100%" alt="K. BHAVANI SANKAR · AI-Enabled Business Analyst · Product &amp; Process Analysis · Requirements Engineering · AI-Assisted Product Delivery">
+</picture>
 
 ## About Me
 
 I’m **K. Bhavani Sankar**, an **AI-Enabled Business Analyst** with approximately three years of experience. I work with business stakeholders, product teams, developers and testers to turn business needs into functionality that teams can build and verify.
+
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/banners/capabilities-compact.svg">
+  <img src="assets/banners/capabilities.svg" width="100%" alt="Business Analysis · Requirements and processes · Stakeholder collaboration / AI-Assisted Product Design · Mockups and workflow visuals · Product screen analysis / Agile Product Delivery · Sprint planning and UAT · Developer and QA coordination">
+</picture>
 
 I gather requirements, map business processes and use AI-assisted UI/UX mockups to clarify how screens should work. I support sprint planning, functional testing and user acceptance testing (UAT). I also write user manuals that guide people through everyday tasks in business applications.
 
@@ -10,15 +18,22 @@ I gather requirements, map business processes and use AI-assisted UI/UX mockups 
 
 My work spans hospitality products, electricity consumer grievance redressal in Karnataka and US food delivery platforms. I’ve helped define minimum viable product (MVP) scope, reviewed user flows with delivery teams and supported testing from functional checks through UAT.
 
+### Requirements & product design
+
+I prepare BRDs, FRDs, user stories and acceptance criteria. AI-assisted mockups help me review screen layouts and workflow steps with developers and testers.
+
 **User manual preparation** — I write step-by-step instructions for different user roles, explaining how each screen supports a business process. I document module features, required inputs, validation rules and expected results. I check the instructions with developers and testers and update them when workflows change.
 
-### PRODUCT DELIVERY & AGILE COLLABORATION
+### Product delivery & Agile collaboration
 
-- **Sprint planning** — I help the team agree on scope and priorities, clarify tasks and answer requirements questions during estimation.
-- **Sprint delivery** — I walk developers through stories, business rules and acceptance criteria. With QA, I clarify workflows and expected results. I follow up on progress and flag missing requirements or implementation blockers that could affect the sprint goal.
-- **Functional review** — I compare implemented behavior with agreed requirements and coordinate follow-up with developers and testers to keep delivery aligned with sprint objectives.
+**Sprint planning** — I help the team agree on scope and priorities, clarify tasks and answer requirements questions during estimation.
 
-## Core Business Analysis Competencies
+**Sprint delivery** — I walk developers through stories, business rules and acceptance criteria. With QA, I clarify workflows and expected results. I follow up on progress and flag missing requirements or implementation blockers that could affect the sprint goal.
+
+**Functional review** — I compare implemented behavior with agreed requirements and coordinate follow-up with developers and testers to keep delivery aligned with sprint objectives.
+
+<details>
+<summary><strong>Core Business Analysis Competencies</strong></summary>
 
 - **Requirements Engineering** — Requirements gathering, BRDs and FRDs, user stories, acceptance criteria and business rules.
 - **Product & Process Analysis** — Business workflow analysis, MVP planning, feature prioritization, product requirements and UI/UX workflow reviews.
@@ -27,15 +42,23 @@ My work spans hospitality products, electricity consumer grievance redressal in 
 - **Quality & Validation** — Functional testing, test scenario preparation, UAT, requirements validation and defect clarification.
 - **User Documentation & Knowledge Transfer** — User manuals, application workflow documentation, step-by-step instructions for features and modules, documentation validation and knowledge transfer support.
 
+</details>
+
 ## Featured Projects
 
-![01 · INNTRYX Ecosystem — connected hospitality product modules](assets/projects/inntryx.svg)
+<a name="inntryx-hospitality-management-ecosystem"></a>
 
-### INNTRYX HOSPITALITY MANAGEMENT ECOSYSTEM
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/projects/inntryx-compact.svg">
+  <img src="assets/projects/inntryx.svg" width="100%" alt="01 · INNTRYX Hospitality Management Ecosystem. POS (web and mobile), KDS (web and mobile), Inventory Management, Vendor Management, Recipe Management (web and mobile), HRMS (web and mobile), Payroll, ATS (web and mobile), AI Insights">
+</picture>
 
 *Hospitality Technology | Restaurant Operations | Product & Process Analysis*
 
-**Business context** — INNTRYX connects restaurant service and kitchen operations with inventory, suppliers, workforce management and business analysis.
+**Business context** — The INNTRYX Hospitality Management Ecosystem connects restaurant service and kitchen operations with inventory, suppliers, workforce management and business analysis.
+
+<details>
+<summary><strong>Module descriptions and platform coverage</strong></summary>
 
 | Module | Application coverage or business function |
 | --- | --- |
@@ -49,6 +72,8 @@ My work spans hospitality products, electricity consumer grievance redressal in 
 | Applicant Tracking System (ATS) | Web and mobile applications |
 | AI Insights | AI-assisted business insights and analysis of operations and business performance |
 
+</details>
+
 **Requirements and design** — I gathered and analyzed requirements across hospitality workflows and helped define MVP scope. I prepared business and functional requirements documents (BRDs and FRDs), user stories and acceptance criteria. I used AI-assisted UI/UX mockups to review screen layouts, fields and workflow steps.
 
 **Delivery collaboration** — I clarified scope during sprint planning and followed up with developers and QA on progress toward sprint goals. I explained business flows to the developers responsible for implementation and walked testers through expected behavior.
@@ -57,9 +82,12 @@ My work spans hospitality products, electricity consumer grievance redressal in 
 
 [Explore a synthetic vendor management example →](case-studies/inntryx/README.md)
 
-![02 · One CGRF web application for electricity consumer grievance redressal across five Karnataka ESCOMs](assets/projects/cgrf.svg)
+<a name="cgrf-web-application"></a>
 
-### CGRF Web Application
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/projects/cgrf-compact.svg">
+  <img src="assets/projects/cgrf.svg" width="100%" alt="02 · CGRF Web Application · Karnataka Electricity Supply Companies · BESCOM, MESCOM, HESCOM, GESCOM, CESC">
+</picture>
 
 **Business context** — CGRF Web Application for Karnataka Electricity Supply Companies (ESCOMs), covering BESCOM, MESCOM, HESCOM, GESCOM and CESC. The application supports electricity consumer grievance redressal across all five organizations.
 
@@ -69,9 +97,12 @@ My work spans hospitality products, electricity consumer grievance redressal in 
 
 [Explore the five ESCOMs, project coverage and synthetic workflow example →](case-studies/cgrf/README.md)
 
-![03 · US Food Delivery Platforms — menu structure and price checks](assets/projects/food-delivery.svg)
+<a name="us-food-delivery-platforms"></a>
 
-### US Food Delivery Platforms
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/projects/food-delivery-compact.svg">
+  <img src="assets/projects/food-delivery.svg" width="100%" alt="03 · US Food Delivery Platforms · Requirements Gathering → Menu Structuring → Pricing Validation → Bulk Onboarding → QA → UAT">
+</picture>
 
 **Business context** — The work covered menu creation, structuring, optimization and bulk onboarding for Grubhub, Uber Eats and Postmates.
 
@@ -85,17 +116,17 @@ My work spans hospitality products, electricity consumer grievance redressal in 
 
 These **synthetic portfolio demonstrations** use fictional requirements and data. They illustrate analysis techniques without disclosing client documents or implying deployment.
 
-| Work sample | Question it answers |
-| --- | --- |
-| [MVP scope](case-studies/inntryx/README.md#mvp-scope) | What belongs in the first release? |
-| [User stories](case-studies/inntryx/README.md#user-stories) | Who needs the change and why? |
-| [Acceptance criteria](case-studies/inntryx/README.md#acceptance-criteria) | What makes a vendor eligible? |
-| [Business process diagram](case-studies/cgrf/README.md#business-process-diagram) | Where can a request return for correction? |
-| [Functional requirements document (FRD)](case-studies/cgrf/README.md#functional-requirements-document) | How should the application respond? |
-| [Business requirements document (BRD)](case-studies/food-delivery/README.md#business-requirements-document) | Which pricing errors should block import? |
-| [Functional test scenarios](case-studies/food-delivery/README.md#functional-test-scenarios) | Which boundary cases matter? |
-| [UAT scenarios](case-studies/food-delivery/README.md#uat-scenarios) | Can an operator correct an import? |
-| [Requirements traceability matrix](case-studies/food-delivery/README.md#requirements-traceability-matrix) | Which tests cover each requirement? |
+<p align="center">
+<a href="case-studies/inntryx/README.md#mvp-scope"><img width="270" src="assets/documents/mvp-scope.svg" alt="MVP scope — What belongs in the first release?"></a>
+<a href="case-studies/inntryx/README.md#user-stories"><img width="270" src="assets/documents/user-stories.svg" alt="User stories — Who needs the change and why?"></a>
+<a href="case-studies/inntryx/README.md#acceptance-criteria"><img width="270" src="assets/documents/acceptance-criteria.svg" alt="Acceptance criteria — What makes a vendor eligible?"></a>
+<a href="case-studies/cgrf/README.md#business-process-diagram"><img width="270" src="assets/documents/business-process-diagram.svg" alt="Business process diagram — Where can a request return for correction?"></a>
+<a href="case-studies/cgrf/README.md#functional-requirements-document"><img width="270" src="assets/documents/functional-requirements-document.svg" alt="Functional requirements document (FRD) — How should the application respond?"></a>
+<a href="case-studies/food-delivery/README.md#business-requirements-document"><img width="270" src="assets/documents/business-requirements-document.svg" alt="Business requirements document (BRD) — Which pricing errors should block import?"></a>
+<a href="case-studies/food-delivery/README.md#functional-test-scenarios"><img width="270" src="assets/documents/functional-test-scenarios.svg" alt="Functional test scenarios — Which boundary cases matter?"></a>
+<a href="case-studies/food-delivery/README.md#uat-scenarios"><img width="270" src="assets/documents/uat-scenarios.svg" alt="UAT scenarios — Can an operator correct an import?"></a>
+<a href="case-studies/food-delivery/README.md#requirements-traceability-matrix"><img width="270" src="assets/documents/requirements-traceability-matrix.svg" alt="Requirements traceability matrix — Which tests cover each requirement?"></a>
+</p>
 
 ## AI-Assisted Business Analysis
 
@@ -105,21 +136,36 @@ I refine mockups against business requirements, then walk developers through pro
 
 **Synthetic portfolio demonstration** — This workflow uses a fictional menu import problem to illustrate how an analyst can review an AI-generated draft.
 
-![Business problem → AI-assisted analysis → Analyst review → Requirements validation → User stories and acceptance criteria → Testing](assets/diagrams/ai-workflow.svg)
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/diagrams/ai-workflow-compact.svg">
+  <img src="assets/diagrams/ai-workflow.svg" width="100%" alt="AI · From problem to testing · Business Problem → AI-Assisted Analysis → Analyst Review → Requirements Validation → User Stories → Testing">
+</picture>
+
+**User stories** include acceptance criteria that testers can check against expected behavior.
 
 Should an invalid price block one menu item or the entire batch? The [synthetic review exercise](ai-assisted-analysis/README.md) shows how to turn a draft assumption into a stakeholder question and a testable acceptance criterion.
 
 ## Tools and Technologies
 
-- **Business Analysis & Delivery** — Azure DevOps, Microsoft Excel, Agile and Scrum, BRD / FRD, user stories and UAT
-- **Data & Technical** — Power BI, Tableau, MySQL and Postman
-- **AI-Assisted Tools** — Google Antigravity, Claude AI through Visual Studio Code, Gemini, OpenAI Codex, GitHub Copilot and ChatGPT
+<img src="assets/icons/delivery.svg" width="30" alt="delivery"> <strong>Business Analysis & Delivery</strong>
+
+Azure DevOps, Microsoft Excel, Agile and Scrum, BRD / FRD, user stories and UAT
+
+<img src="assets/icons/data.svg" width="30" alt="data"> <strong>Data & Technical Tools</strong>
+
+Power BI, Tableau, MySQL and Postman
+
+<img src="assets/icons/ai.svg" width="30" alt="ai"> <strong>AI-Assisted Tools</strong>
+
+Google Antigravity, Claude AI through Visual Studio Code, Gemini, OpenAI Codex, GitHub Copilot and ChatGPT
 
 ## Education
 
 B.Tech in Mechanical Engineering · 2017
 
 ## Connect With Me
+
+![K. BHAVANI SANKAR](assets/banners/footer.svg)
 
 - **GitHub** — [@Sankarkbs](https://github.com/Sankarkbs)
 - **LinkedIn** — [LinkedIn Profile](https://www.linkedin.com/in/bhavani-sankar-2975ba109/)

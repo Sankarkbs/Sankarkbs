@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img"><title>ai</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#080E1B"/><stop offset=".55" stop-color="#101B2D"/><stop offset="1" stop-color="#17243A"/></linearGradient>
+<linearGradient id="tile" x2=".8" y2="1"><stop stop-color="#20314B"/><stop offset="1" stop-color="#0C1526"/></linearGradient>
+<linearGradient id="foil" x2=".75" y2="1"><stop stop-color="#FFF0C1"/><stop offset=".55" stop-color="#F5C96A"/><stop offset="1" stop-color="#B98735"/></linearGradient>
+<radialGradient id="lit"><stop stop-color="#F5C96A" stop-opacity=".25"/><stop offset="1" stop-color="#D8AD55" stop-opacity="0"/></radialGradient>
+</defs><rect x="0" y="0" width="48" height="48" rx="2.112" fill="url(#bg)" stroke="none"/><g transform="translate(24 24) scale(0.83)"><path stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="#F5C96A" stroke-width="2.2" d="M0 -18Q1 -1 17 0Q1 1 0 18Q-1 1 -17 0Q-1 -1 0 -18ZM14 -18V-10M10 -14H18"/></g></svg>
