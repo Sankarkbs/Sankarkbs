@@ -16,9 +16,10 @@
 | ID | Input | Expected behavior |
 | --- | --- | --- |
 | FT-01 | Soup at 0.01 and rice at 5 | Accept both prices |
-| FT-02 | Zero, blank, -1, $5 and 4.999 | Flag all five rows without rounding |
+| FT-02 | 0, blank, -1, $5 and 4.999 | Hold the batch, explain each error and retain the original values without rounding |
 | FT-03 | Soup at 4.50 and rice at 0 | Hold both rows and identify rice as invalid |
 | FT-04 | Correct rice to 5.00 and resubmit | Import exactly two items once |
+| FT-05 | Soup at 4.50 and rice at 4.999 | Hold both rows and flag the extra decimal place on rice. Keep 4.999 for correction |
 
 ## UAT scenarios
 
@@ -27,8 +28,8 @@
 
 ## Requirements traceability matrix
 
-- **BR-01** — FT-01, FT-02, FT-03 → UAT-01, UAT-02
+- **BR-01** — FT-01, FT-02, FT-03, FT-04, FT-05 → UAT-01, UAT-02
 
-- **BR-02** — FT-03, FT-04 → UAT-01, UAT-02
+- **BR-02** — FT-02, FT-03, FT-04, FT-05 → UAT-01, UAT-02
 
 [Return to portfolio](../../README.md)

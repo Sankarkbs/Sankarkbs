@@ -20,9 +20,11 @@ A kitchen buyer needs to distinguish vendors that are ready for orders from vend
 
 **US-01** — Given a submission is pending, when the reviewer returns it with a blank reason, then keep it pending and request a reason.
 
+**US-01** — Given a submission is pending, when the reviewer returns it with a reason, then mark it as returned and show the buyer the reason for correction.
+
 **US-01** — Given a record was returned, when the buyer corrects and resubmits it, then move it to pending review, with ordering blocked.
 
-**US-02** — Given a reviewer approves a pending record, when the buyer opens the selector, then include the approved vendor.
+**US-02** — Given a reviewer approves a pending record, when the buyer opens the selector, then include the approved vendor and exclude pending and returned vendors.
 
 **US-02** — Given an open order references a vendor that is no longer approved, when the buyer submits the order, then block submission and ask for an eligible vendor.
 

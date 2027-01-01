@@ -1,14 +1,39 @@
-# Request submission and correction
+# CGRF Web Application
 
-**Synthetic portfolio demonstration** · This fictional public service workflow illustrates functional analysis. It does not describe BESCOM procedures, actual screens or live system behavior.
+The CGRF Web Application supports electricity consumer grievance redressal across five Karnataka Electricity Supply Companies (ESCOMs).
 
-## Business process diagram
+## Organizations and project coverage
+
+The locations below describe the project scope and may cover only part of each organization’s service area.
+
+- **BESCOM** — Bangalore Electricity Supply Company Limited<br>
+  Bengaluru, Kolar, Tumakuru, Chitradurga and Davanagere.
+- **MESCOM** — Mangalore Electricity Supply Company Limited<br>
+  Dakshina Kannada, Udupi, Chikkamagaluru and Shivamogga.
+- **HESCOM** — Hubli Electricity Supply Company Limited<br>
+  Dharwad, Belagavi and Uttara Kannada.
+- **GESCOM** — Gulbarga Electricity Supply Company Limited<br>
+  Kalaburagi, Ballari, Bidar and Raichur.
+- **CESC** — Chamundeshwari Electricity Supply Corporation<br>
+  Mysuru, Mandya, Hassan and Kodagu.
+
+## My Business Analyst responsibilities
+
+I analyzed business requirements, examined application workflows and helped define functional requirements. I also prepared user manuals with instructions for using the application.
+
+---
+
+## Synthetic portfolio demonstration
+
+**Request submission and correction** is a fictional example of functional analysis. The diagram and requirements below illustrate a sample workflow. They do not describe any ESCOM’s procedures, actual screens or production behavior.
+
+### Business process diagram
 
 ![A draft passes through a completeness check. Missing details return it for correction. A complete request receives a reference.](../../assets/diagrams/request.svg)
 
 A requester submits a draft. Missing details send the requester back to edit the same draft. A complete submission receives a reference.
 
-## Functional requirements document
+### Functional requirements document
 
 **Objective** — Let a requester correct missing information without retyping valid entries or generating duplicate references.
 

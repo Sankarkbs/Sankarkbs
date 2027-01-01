@@ -8,7 +8,7 @@ I gather requirements, map business processes and use AI-assisted UI/UX mockups 
 
 ## Professional Experience
 
-My work spans hospitality products, a government electricity board web application and US food delivery platforms. I’ve helped define minimum viable product (MVP) scope, reviewed user flows with delivery teams and supported testing from functional checks through UAT.
+My work spans hospitality products, electricity consumer grievance redressal in Karnataka and US food delivery platforms. I’ve helped define minimum viable product (MVP) scope, reviewed user flows with delivery teams and supported testing from functional checks through UAT.
 
 **User manual preparation** — I write step-by-step instructions for different user roles, explaining how each screen supports a business process. I document module features, required inputs, validation rules and expected results. I check the instructions with developers and testers and update them when workflows change.
 
@@ -57,17 +57,17 @@ My work spans hospitality products, a government electricity board web applicati
 
 [Explore a synthetic vendor management example →](case-studies/inntryx/README.md)
 
-![02 · CGRF Web Application — application workflow and decision points](assets/projects/cgrf.svg)
+![02 · One CGRF web application for electricity consumer grievance redressal across five Karnataka ESCOMs](assets/projects/cgrf.svg)
 
 ### CGRF Web Application
 
-**Business context** — CGRF is a web application for BESCOM, the electricity distribution company in Bangalore.
+**Business context** — CGRF Web Application for Karnataka Electricity Supply Companies (ESCOMs), covering BESCOM, MESCOM, HESCOM, GESCOM and CESC. The application supports electricity consumer grievance redressal across all five organizations.
 
 **My role** — I analyzed business requirements and examined the application’s workflows.
 
 **Contributions** — I helped define functional requirements and prepared user manuals with instructions for using the application.
 
-[Review a synthetic workflow specification →](case-studies/cgrf/README.md)
+[Explore the five ESCOMs, project coverage and synthetic workflow example →](case-studies/cgrf/README.md)
 
 ![03 · US Food Delivery Platforms — menu structure and price checks](assets/projects/food-delivery.svg)
 
