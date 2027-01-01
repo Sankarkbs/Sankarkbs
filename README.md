@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 720px)" srcset="assets/banners/profile-compact.svg">
-  <img src="assets/banners/profile.svg" width="100%" alt="K. BHAVANI SANKAR · AI-Enabled Business Analyst · Product &amp; Process Analysis · Requirements Engineering · AI-Assisted Product Delivery">
+  <img src="assets/banners/profile.svg" width="100%" alt="K. BHAVANI SANKAR · AI-Enabled Business Analyst · Product &amp; Process Analysis · Requirements Engineering · AI-Assisted Product Delivery · Cross-Functional Coordination">
 </picture>
 
 ## About Me
 
-I’m **K. Bhavani Sankar**, an **AI-Enabled Business Analyst** with approximately three years of experience. I work with business stakeholders, product teams, developers and testers to turn business needs into functionality that teams can build and verify.
+I’m **K. Bhavani Sankar**, an **AI-Enabled Business Analyst** with approximately three years of experience. I connect business and product stakeholders with development, mobile, QA, UI/UX and marketing teams. I translate business needs into product workflows and help teams agree on how the application should behave.
 
 <picture>
   <source media="(max-width: 720px)" srcset="assets/banners/capabilities-compact.svg">
@@ -18,29 +18,60 @@ I gather requirements, map business processes and use AI-assisted UI/UX mockups 
 
 My work spans hospitality products, electricity consumer grievance redressal in Karnataka and US food delivery platforms. I’ve helped define minimum viable product (MVP) scope, reviewed user flows with delivery teams and supported testing from functional checks through UAT.
 
-### Requirements & product design
+**Requirements Engineering and Documentation** — I gather stakeholder requirements, document business rules and exceptions in BRDs and FRDs, and write user stories with acceptance criteria.
 
-I prepare BRDs, FRDs, user stories and acceptance criteria. AI-assisted mockups help me review screen layouts and workflow steps with developers and testers.
+**Product Analysis and Workflow Design** — I map business processes, prioritize features with product teams and review how users move between screens on web and mobile.
 
-**User manual preparation** — I write step-by-step instructions for different user roles, explaining how each screen supports a business process. I document module features, required inputs, validation rules and expected results. I check the instructions with developers and testers and update them when workflows change.
+**AI-Assisted UI/UX Mockup Preparation** — I use Google Antigravity to turn requirements into screen-level mockups. I walk UI/UX designers, web and mobile developers and QA through proposed interactions, then refine the designs against business needs.
 
-### Product delivery & Agile collaboration
+**Agile and Scrum Delivery** — I participate in sprint refinement sessions and sprint planning, clarify scope and tasks, and answer questions during estimation. At daily stand-up meetings, I track progress, flag requirement gaps and blockers, and coordinate follow-up with the relevant teams to support sprint goals. In sprint review meetings, I compare delivered functionality with business expectations and capture feedback for the next sprint.
 
-**Sprint planning** — I help the team agree on scope and priorities, clarify tasks and answer requirements questions during estimation.
+**Product Backlog Management** — I maintain the product backlog, organize features and pending requirements, and clarify priorities with stakeholders. During backlog refinement, I break requirements into actionable stories, define acceptance criteria with development and QA input, and track open questions while preparing sprint scope.
 
-**Sprint delivery** — I walk developers through stories, business rules and acceptance criteria. With QA, I clarify workflows and expected results. I follow up on progress and flag missing requirements or implementation blockers that could affect the sprint goal.
+<details>
+<summary><strong>Agile delivery lifecycle · My contribution at each stage</strong></summary>
 
-**Functional review** — I compare implemented behavior with agreed requirements and coordinate follow-up with developers and testers to keep delivery aligned with sprint objectives.
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/diagrams/sprint-compact.svg">
+  <img src="assets/diagrams/sprint.svg" width="100%" alt="Product backlog → Backlog refinement → Sprint planning → Daily stand-ups → Development and testing → Sprint review → Sprint feedback and next sprint">
+</picture>
+
+</details>
+
+### Cross-Functional Team Coordination
+
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/diagrams/collaboration-compact.svg">
+  <img src="assets/diagrams/collaboration.svg" width="100%" alt="Cross-functional product delivery · The Business Analyst connects business and product stakeholders, development, mobile application, QA and testing, UI/UX design and marketing teams.">
+</picture>
+
+<details>
+<summary><strong>How I work with each team</strong></summary>
+
+- **Business and product stakeholders** — I clarify business needs, priorities and intended outcomes, then translate them into workflows the delivery teams can review.
+- **Development team** — I explain business requirements, workflows, rules and exceptions. I resolve questions about stories, acceptance criteria and expected behavior, then review implementation against business expectations.
+- **Mobile application team** — I explain mobile workflows, screen requirements and user interactions. I clarify expected behavior during implementation and coordinate requirements across web and mobile.
+- **QA and testing team** — I review workflows, functional requirements, test scenarios and acceptance criteria with testers. I help clarify defects and coordinate requirement-related corrections.
+- **UI/UX design team** — I provide functional input on screen designs, review mockups for missing fields, actions or steps, and check navigation and screen behavior against business requirements.
+- **Marketing team** — I coach INNTRYX marketing colleagues on product features, module capabilities and usage scenarios so they can communicate functionality accurately.
+
+</details>
+
+**Functional Testing and UAT** — I prepare test scenarios, perform functional checks with QA and support user acceptance testing. I compare results with requirements and help validate corrections.
+
+**User Manual and Product Documentation** — I write step-by-step instructions for different user roles, explaining how each screen supports a business process. I document module features, required inputs, validation rules and expected results. I check the instructions with developers and testers and update them when workflows change.
+
+**Product Knowledge Transfer** — I conduct INNTRYX product walkthroughs for marketing teams, using business workflows to show how people use each feature and to clarify what the product supports.
 
 <details>
 <summary><strong>Core Business Analysis Competencies</strong></summary>
 
-- **Requirements Engineering** — Requirements gathering, BRDs and FRDs, user stories, acceptance criteria and business rules.
-- **Product & Process Analysis** — Business workflow analysis, MVP planning, feature prioritization, product requirements and UI/UX workflow reviews.
-- **AI-Assisted Product Design** — Mockup preparation, screen analysis, workflow visualization, AI-assisted documentation and requirements refinement.
-- **Agile & Sprint Collaboration** — Sprint planning, scope clarification, developer and QA coordination, progress tracking and sprint goal alignment.
-- **Quality & Validation** — Functional testing, test scenario preparation, UAT, requirements validation and defect clarification.
-- **User Documentation & Knowledge Transfer** — User manuals, application workflow documentation, step-by-step instructions for features and modules, documentation validation and knowledge transfer support.
+- **Requirements Engineering** — Requirement gathering, BRDs and FRDs, user stories, acceptance criteria and business rules.
+- **Product & Process Analysis** — Workflow analysis, MVP planning, feature prioritization, product requirements, product backlog management and business process mapping.
+- **AI-Assisted Product Design** — Mockup preparation, screen-level analysis, workflow visualization, AI-assisted documentation and requirements refinement.
+- **Agile & Scrum Delivery** — Sprint planning, daily stand-ups, sprint refinement, sprint reviews, backlog refinement, progress tracking and sprint goal alignment.
+- **Cross-Functional Collaboration** — Developer and mobile application team coordination, QA and UI/UX collaboration, marketing product coaching and business workflow communication.
+- **Quality & Documentation** — Functional testing, test scenarios, UAT, requirements validation, defect clarification, user manuals, product documentation and knowledge transfer.
 
 </details>
 
@@ -76,7 +107,9 @@ I prepare BRDs, FRDs, user stories and acceptance criteria. AI-assisted mockups 
 
 **Requirements and design** — I gathered and analyzed requirements across hospitality workflows and helped define MVP scope. I prepared business and functional requirements documents (BRDs and FRDs), user stories and acceptance criteria. I used AI-assisted UI/UX mockups to review screen layouts, fields and workflow steps.
 
-**Delivery collaboration** — I clarified scope during sprint planning and followed up with developers and QA on progress toward sprint goals. I explained business flows to the developers responsible for implementation and walked testers through expected behavior.
+**Backlog and sprint delivery** — I maintained the product backlog and clarified scope during refinement and sprint planning. I participated in daily stand-ups and sprint reviews, tracked progress with developers and QA, and followed up on blockers to help the team meet sprint goals.
+
+**Cross-functional collaboration** — I reviewed mockups with UI/UX designers, aligned web and mobile workflows with the developers responsible for implementation, and explained expected behavior to testers. I also coached the marketing team through product walkthroughs covering module functionality, business workflows and usage scenarios.
 
 **Validation and user guidance** — I performed functional testing, coordinated UAT and reviewed implemented features against business requirements. I prepared user manuals and documented application workflows to explain how users complete tasks across screens.
 
@@ -130,7 +163,7 @@ These **synthetic portfolio demonstrations** use fictional requirements and data
 
 ## AI-Assisted Business Analysis
 
-**Product design collaboration** — I use AI tools to analyze product requirements, visualize workflows and prepare product documentation. I translate requirements into screen concepts, UI/UX mockups and functional demonstrations. Reviewing layouts, forms, fields, navigation and user interactions helps me spot missing fields and gaps between steps.
+**Product design collaboration** — I use Google Antigravity, Claude through Visual Studio Code, Gemini, OpenAI Codex, GitHub Copilot and ChatGPT to analyze product requirements, visualize workflows and prepare product documentation. I translate requirements into screen concepts, UI/UX mockups and functional demonstrations. Reviewing layouts, forms, fields, navigation and user interactions helps me spot missing fields and gaps between steps.
 
 I refine mockups against business requirements, then walk developers through proposed screens and explain expected behavior and results to testers. These design reviews give both teams a shared reference for implementation and validation.
 
