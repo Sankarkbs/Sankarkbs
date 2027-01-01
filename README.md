@@ -81,7 +81,7 @@ My work spans hospitality products, electricity consumer grievance redressal in 
 
 <picture>
   <source media="(max-width: 720px)" srcset="assets/projects/inntryx-compact.svg">
-  <img src="assets/projects/inntryx.svg" width="100%" alt="01 · INNTRYX Hospitality Management Ecosystem. POS (web and mobile), KDS (web and mobile), Inventory Management, Vendor Management, Recipe Management (web and mobile), HRMS (web and mobile), Payroll, ATS (web and mobile), AI Insights">
+  <img src="assets/projects/inntryx.svg" width="100%" alt="01 · INNTRYX Hospitality Management Ecosystem. POS (Web + Mobile), KDS (Web + Mobile), Inventory Management (Web Only), Vendor Management (Web + Mobile), Recipe Management (Web Only), HRMS (Web + Mobile), Payroll (Web Only), ATS (Web + Mobile), AI Insights (Web Only)">
 </picture>
 
 *Hospitality Technology | Restaurant Operations | Product & Process Analysis*
@@ -91,17 +91,17 @@ My work spans hospitality products, electricity consumer grievance redressal in 
 <details>
 <summary><strong>Module descriptions and platform coverage</strong></summary>
 
-| Module | Application coverage or business function |
+| Module | Application coverage and business function |
 | --- | --- |
-| Point of Sale (POS) | Web and mobile applications |
-| Kitchen Display System (KDS) | Web and mobile applications |
-| Inventory Management | Inventory operations and stock management |
-| Vendor Management | Vendor onboarding, verification and ongoing operations |
-| Recipe Management | Web and mobile applications |
-| HRMS | Web and mobile applications |
-| Payroll | Payroll management workflows |
-| Applicant Tracking System (ATS) | Web and mobile applications |
-| AI Insights | AI-assisted business insights and analysis of operations and business performance |
+| Point of Sale (POS) | Web + Mobile |
+| Kitchen Display System (KDS) | Web + Mobile |
+| Inventory Management | Web Only — Inventory operations and stock management |
+| Vendor Management | Web + Mobile — Vendor onboarding, verification and ongoing operations |
+| Recipe Management | Web Only |
+| HRMS | Web + Mobile |
+| Payroll | Web Only — Payroll management workflows |
+| Applicant Tracking System (ATS) | Web + Mobile |
+| AI Insights | Web Only — AI-assisted business insights and analysis of operations and business performance |
 
 </details>
 

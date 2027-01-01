@@ -1,5 +1,7 @@
 # Vendor approval before ordering
 
+**INNTRYX module coverage** — Vendor Management supports **Web + Mobile**.
+
 **Synthetic portfolio demonstration** · Fictional requirements for a hospitality purchasing team. This example describes proposed behavior only.
 
 My INNTRYX contribution included requirements, MVP planning, workflow reviews and validation. A mockup shows a layout, a prototype demonstrates interactions, development implements features and production serves live users. This sample assigns no release stage to any INNTRYX module.
